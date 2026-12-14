@@ -1,0 +1,9 @@
+body { margin:0; background:#F8F7F5; color:#2E2B29; font-family:-apple-system, "Hiragino Sans", sans-serif; line-height:1.85; }
+main { max-width:680px; margin:0 auto; padding:40px 22px 64px; }
+h1 { font-size:23px; font-weight:500; letter-spacing:0.06em; margin:0 0 6px; }
+h2 { font-size:16px; font-weight:500; margin:32px 0 6px; padding-left:10px; border-left:3px solid #D9A3BE; }
+p, li { font-size:15px; }
+.date { color:#7A7470; font-size:13px; }
+.lead { color:#4A4542; }
+a { color:#A2587F; }
+nav { margin-top:40px; font-size:13px; color:#7A7470; }
